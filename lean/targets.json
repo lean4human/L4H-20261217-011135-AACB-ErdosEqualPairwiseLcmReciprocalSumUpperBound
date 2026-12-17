@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011135-AACB-ErdosEqualPairwiseLcmReciprocalSumUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "342f1216def680688c3c1be454402e6ced4fe7c5ee011fe0dbaddfc30f63b491",
+      "source": {
+        "revision": "6974bb58ec58aed5496f70140bbc6cd6063fedbe",
+        "path": "README.md",
+        "sha256": "6f161db5018664a49e591ebb55e6b50f392bdc674eb9b1c72f78657dd2311272",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 127 (PDF page 5), equations (19) and (20) and the prime-multiplier count immediately before “I do not know how much (19) can be weakened.”",
+        "prior_credit": "Erdős supplied the prime-multiplier double count on page 127. The Erdős Problems entry states the resulting upper bound explicitly. Formal Conjectures records the same bound as a variant of Problem 856."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $k\\ge 3$ there is a constant $C_k>0$ such that for all sufficiently large $N$,\n$$f_k(N)\\le C_k\\frac{\\log N}{\\log\\log N}.$$",
+          "title": "Erdős’s reciprocal sum bound for sets avoiding equal pairwise least common multiples",
+          "value": "The formal statement specifies which sets contribute to the maximum and makes the dependence of the bound on the fixed tuple size explicit."
+        },
+        "zh": {
+          "statement": "对每个固定整数 $k\\ge 3$，存在常数 $C_k>0$，使得对所有充分大的 $N$，\n$$f_k(N)\\le C_k\\frac{\\log N}{\\log\\log N}.$$",
+          "title": "禁止两两最小公倍数相等时的 Erdős 倒数和上界",
+          "value": "形式化明确哪些集合参与取最大值，并规定上界常数可依赖于固定的禁构型大小。"
+        }
+      }
+    }
+  }
 }
